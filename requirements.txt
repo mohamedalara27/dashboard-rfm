@@ -1,0 +1,9 @@
+
+pandas
+plotly
+dash
+sqlalchemy
+pymysql
+cryptography
+scikit-learn
+python-dotenv
